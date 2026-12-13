@@ -1,0 +1,11 @@
+{
+  "title": "Saravana resume",
+  "description": "A polished resume-style profile page that helps professionals showcase their experience, skills, and achievements to prospective employers and clients.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
