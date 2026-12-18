@@ -517,7 +517,7 @@ function App() {
     let active = true;
     const controller = new AbortController();
     const timeout = window.setTimeout(() => controller.abort(), 10000);
-    audioFile.current = fetch("/sounds/keyboard-taps.wav", { signal: controller.signal }).then(
+    audioFile.current = fetch(`${import.meta.env.BASE_URL}sounds/keyboard-taps.wav`, { signal: controller.signal }).then(
       (response) => {
         if (!response.ok) throw new Error(`Keyboard audio returned ${response.status}`);
         return response.arrayBuffer();
@@ -684,7 +684,7 @@ function App() {
     }
 
     if (command === "resume") {
-      window.open("/Saravanakumar_A_Resume.pdf", "_blank");
+      window.open(`${import.meta.env.BASE_URL}Saravanakumar_A_Resume.pdf`, "_blank");
     }
 
     if (
@@ -748,7 +748,7 @@ function App() {
             ))}
           </nav>
 
-          <a href="/Saravanakumar_A_Resume.pdf" download className="terminal-button ml-auto">
+          <a href={`${import.meta.env.BASE_URL}Saravanakumar_A_Resume.pdf`} download className="terminal-button ml-auto">
             <span className="text-emerald-400">↓</span>
             resume.pdf
           </a>
@@ -1627,7 +1627,7 @@ function App() {
                 </a>
                 <a
                   className="transition hover:text-emerald-300"
-                  href="/Saravanakumar_A_Resume.pdf"
+                  href={`${import.meta.env.BASE_URL}Saravanakumar_A_Resume.pdf`}
                   download
                 >
                   download resume ↓
